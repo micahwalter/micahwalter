@@ -6,7 +6,6 @@ I'm a solutions architect passionate about building interesting things.
 
 <!-- recent_activity starts -->
 - Starred [awslabs/codekb](https://github.com/awslabs/codekb) - *Nov 21, 2026*
-- Opened issue [#157](https://github.com/micahwalter/micahwalter-www/issues/157) in micahwalter/micahwalter-www - *Nov 01, 2026*
 <!-- recent_activity ends -->
 
 ## Recent Blog Posts
