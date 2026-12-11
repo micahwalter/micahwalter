@@ -5,6 +5,7 @@ I'm a solutions architect passionate about building interesting things.
 ## Recent Activity
 
 <!-- recent_activity starts -->
+- Starred [papapitufo/atlas](https://github.com/papapitufo/atlas) - *Dec 11, 2026*
 - Starred [awslabs/codekb](https://github.com/awslabs/codekb) - *Nov 21, 2026*
 <!-- recent_activity ends -->
 
