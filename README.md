@@ -5,10 +5,13 @@ I'm a solutions architect passionate about building interesting things.
 ## Recent Activity
 
 <!-- recent_activity starts -->
-- Opened pull request [#167](https://github.com/micahwalter/micahwalter-www/pull/167) in micahwalter/micahwalter-www - *Dec 25, 2026*
 - Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 25, 2026*
-- Merged pull request [#166](https://github.com/micahwalter/micahwalter-www/pull/166) in micahwalter/micahwalter-www - *Dec 25, 2026*
 - Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 24, 2026*
+- Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 25, 2026*
+- Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 25, 2026*
+- Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 25, 2026*
+- Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 24, 2026*
+- Created branch in [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 24, 2026*
 - Pushed to [micahwalter/micahwalter-www](https://github.com/micahwalter/micahwalter-www) - *Dec 24, 2026*
 <!-- recent_activity ends -->
 
@@ -34,7 +37,7 @@ I'm a solutions architect passionate about building interesting things.
 ### [micahwalter-www](https://github.com/micahwalter/micahwalter-www)
 www
 
-**Language**: JavaScript | **Stars**: 1
+**Language**: TypeScript | **Stars**: 1
 <!-- featured_projects ends -->
 
 ## Recent Releases
